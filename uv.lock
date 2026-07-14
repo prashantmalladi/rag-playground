@@ -1575,6 +1575,19 @@ wheels = [
 ]
 
 [[package]]
+name = "pageindex"
+version = "0.2.8"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "openai" },
+    { name = "requests" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/33/cc/27fb5f21b9ea91ed4b74a4d31190271b820955e71a323f260e138f50ef83/pageindex-0.2.8.tar.gz", hash = "sha256:b5baeed581a974cc8348b96527916e9021d48513c2310bb9b3f66a8b677e610c", size = 4986, upload-time = "2026-03-15T20:13:01.554Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c2/6e/e4ca8bd2453d19aae7d134f5ea37abe3c2f625dd1a5164fcca520d36da5a/pageindex-0.2.8-py3-none-any.whl", hash = "sha256:723321734061990420a338f223abe651502ff082c228d112f9d9bc39e8deaed0", size = 5977, upload-time = "2026-03-15T20:13:00.517Z" },
+]
+
+[[package]]
 name = "propcache"
 version = "0.5.2"
 source = { registry = "https://pypi.org/simple" }
@@ -1860,6 +1873,7 @@ source = { virtual = "." }
 dependencies = [
     { name = "chromadb" },
     { name = "faiss-cpu" },
+    { name = "groq" },
     { name = "langchain" },
     { name = "langchain-community" },
     { name = "langchain-core" },
@@ -1868,6 +1882,7 @@ dependencies = [
     { name = "langchain-openai" },
     { name = "langchain-text-splitters" },
     { name = "langgraph" },
+    { name = "pageindex" },
     { name = "pymupdf" },
     { name = "pypdf" },
     { name = "python-dotenv" },
@@ -1879,6 +1894,7 @@ dependencies = [
 requires-dist = [
     { name = "chromadb", specifier = ">=1.5.9" },
     { name = "faiss-cpu", specifier = ">=1.14.3" },
+    { name = "groq", specifier = ">=0.37.1" },
     { name = "langchain", specifier = ">=1.3.13" },
     { name = "langchain-community", specifier = ">=0.4.2" },
     { name = "langchain-core", specifier = ">=1.4.9" },
@@ -1887,6 +1903,7 @@ requires-dist = [
     { name = "langchain-openai", specifier = ">=1.3.5" },
     { name = "langchain-text-splitters", specifier = ">=1.1.2" },
     { name = "langgraph", specifier = ">=1.2.9" },
+    { name = "pageindex", specifier = ">=0.2.8" },
     { name = "pymupdf", specifier = ">=1.28.0" },
     { name = "pypdf", specifier = ">=6.14.2" },
     { name = "python-dotenv", specifier = ">=1.2.2" },
